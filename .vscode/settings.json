@@ -1,0 +1,56 @@
+{
+    "workbench.iconTheme": "material-icon-theme",
+
+    "editor.mouseWheelZoom": true,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "editor.formatOnSave": true,
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false,
+    "[json]": {
+        "editor.tabSize": 4,
+        "editor.insertSpaces": true
+    },
+    "prettier.tabWidth": 4,
+    "prettier.useTabs": false,
+    "terminal.integrated.defaultProfile.windows": "Git Bash",
+    "terminal.integrated.fontFamily": "monospace",
+    "terminal.integrated.fontWeight": "bold",
+    "terminal.integrated.lineHeight": 1.2,
+    "terminal.integrated.fontSize": 13,
+    "editor.guides.bracketPairs": true,
+    "editor.guides.bracketPairsHorizontal": true,
+    "security.workspace.trust.untrustedFiles": "open",
+    "tabnine.experimentalAutoImports": true,
+    "workbench.startupEditor": "none",
+    "workbench.layoutControl.enabled": false,
+    "workbench.colorCustomizations": {
+        "terminal.foreground": "#16b2c7",
+        "terminal.background": "#000000", // Explicitly set terminal background to black
+        "editor.background": "#0e0d0d" // Example editor background for Monokai
+    },
+
+    "workbench.settings.applyToAllProfiles": ["workbench.colorCustomizations"],
+    "javascript.updateImportsOnFileMove.enabled": "always",
+    "window.titleBarStyle": "custom",
+    "workbench.preferredHighContrastColorTheme": "Default Dark Modern",
+    "workbench.preferredHighContrastLightColorTheme": "Default Dark Modern",
+    "workbench.preferredLightColorTheme": "Default Dark Modern",
+    "editor.codeActionsOnSave": {},
+    "workbench.colorTheme": "Monokai Night",
+    "explorer.confirmDelete": false,
+    "workbench.editor.empty.hint": "hidden",
+    "typescript.updateImportsOnFileMove.enabled": "always",
+    "editor.quickSuggestions": {
+        "other": "on",
+        "comments": "off",
+        "strings": "on"
+    },
+    "editor.suggestOnTriggerCharacters": true,
+    "editor.inlineSuggest.enabled": true,
+    "editor.parameterHints.enabled": true,
+    "editor.wordBasedSuggestions": "currentDocument",
+    "editor.acceptSuggestionOnEnter": "on",
+    "editor.snippetSuggestions": "inline",
+    "typescript.tsdk": "node_modules/typescript/lib"
+}

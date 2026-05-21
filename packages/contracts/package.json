@@ -1,0 +1,12 @@
+{
+    "name": "@guessing-game/contracts",
+    "version": "1.0.0",
+    "main": "src/schemas.ts",
+    "types": "src/schemas.ts",
+    "scripts": {
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "zod": "^4.3.6"
+    }
+}

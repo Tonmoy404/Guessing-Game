@@ -1,0 +1,33 @@
+{
+    "name": "@guessing-game/auth-service",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "build": "nest build",
+        "format": "prettier --write \"src/**/*.ts\"",
+        "start": "nest start",
+        "start:dev": "nest start --watch",
+        "start:prod": "node dist/main"
+    },
+    "dependencies": {
+        "@guessing-game/config": "workspace:*",
+        "@guessing-game/contracts": "workspace:*",
+        "@nestjs/common": "^11.1.14",
+        "@nestjs/core": "^11.1.14",
+        "@nestjs/platform-express": "^11.1.14",
+        "@nestjs/swagger": "^11.2.6",
+        "@nestjs/typeorm": "^11.0.0",
+        "nestjs-zod": "^5.1.1",
+        "pg": "^8.19.0",
+        "reflect-metadata": "^0.2.2",
+        "rxjs": "^7.8.2",
+        "swagger-ui-express": "^5.0.1",
+        "typeorm": "^0.3.28",
+        "zod": "^4.3.6"
+    },
+    "devDependencies": {
+        "@nestjs/cli": "^11.0.16",
+        "@nestjs/schematics": "^11.0.9",
+        "@types/express": "^5.0.6"
+    }
+}
