@@ -1,0 +1,22 @@
+{
+  "name": "@guessing-game/database",
+  "version": "1.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "typeorm": "typeorm-ts-node-commonjs -d src/data-source.ts",
+    "migration:generate": "pnpm typeorm migration:generate",
+    "migration:push": "pnpm typeorm migration:run",
+    "migration:revert": "pnpm typeorm migration:revert"
+  },
+  "dependencies": {
+    "@guessing-game/config": "workspace:*",
+    "pg": "^8.19.0",
+    "typeorm": "^0.3.28"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2"
+  }
+}

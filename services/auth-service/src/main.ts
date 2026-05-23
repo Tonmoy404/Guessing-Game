@@ -1,8 +1,8 @@
 import { NestFactory } from "@nestjs/core";
-import { ENV } from "@guessing-game/config";
 import { AppModule } from "./app.module";
 import { DocumentBuilder, SwaggerModule } from "@nestjs/swagger";
 import { cleanupOpenApiDoc, ZodValidationPipe } from "nestjs-zod";
+import { ENV } from "@guessing-game/config";
 
 async function bootstrap() {
     const app = await NestFactory.create(AppModule);
@@ -21,7 +21,7 @@ async function bootstrap() {
     await app.listen(ENV.AUTH_PORT);
     console.log(`🚀 Auth Service is running on port: ${ENV.AUTH_PORT}`);
     console.log(
-        `🚀 Swagger Documentation is running on port: https://localhost:${ENV.AUTH_PORT}/api/docs`,
+        `🚀 Swagger Documentation is running on port: http://localhost:${ENV.AUTH_PORT}/api/docs`,
     );
 }
 bootstrap();

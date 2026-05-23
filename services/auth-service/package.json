@@ -7,11 +7,13 @@
         "format": "prettier --write \"src/**/*.ts\"",
         "start": "nest start",
         "start:dev": "nest start --watch",
+        "dev": "nest start --watch",
         "start:prod": "node dist/main"
     },
     "dependencies": {
         "@guessing-game/config": "workspace:*",
         "@guessing-game/contracts": "workspace:*",
+        "@guessing-game/database": "workspace:*",
         "@nestjs/common": "^11.1.14",
         "@nestjs/core": "^11.1.14",
         "@nestjs/platform-express": "^11.1.14",
